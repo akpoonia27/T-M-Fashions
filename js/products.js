@@ -85,8 +85,8 @@ const _HARDCODED_PRODUCTS = [
       "https://images.pexels.com/photos/19115384/pexels-photo-19115384.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
       "https://images.pexels.com/photos/8711176/pexels-photo-8711176.jpeg?auto=compress&cs=tinysrgb&h=600&w=900"
     ],
-    materialCost: 6900,
-    stitchingPrice: 1500,
+    materialCost: 2000,
+    stitchingPrice: 1000,
     deliveryCharge: DELIVERY_CHARGE
   },
 
@@ -108,7 +108,7 @@ const _HARDCODED_PRODUCTS = [
       "https://images.pexels.com/photos/20883949/pexels-photo-20883949.jpeg?auto=compress&cs=tinysrgb&h=600&w=900"
     ],
     materialCost: 16100,
-    stitchingPrice: 3500,
+    stitchingPrice: 4000,
     deliveryCharge: DELIVERY_CHARGE
   },
 
@@ -130,7 +130,7 @@ const _HARDCODED_PRODUCTS = [
       "https://images.pexels.com/photos/12972006/pexels-photo-12972006.jpeg?auto=compress&cs=tinysrgb&h=600&w=900"
     ],
     materialCost: 4100,
-    stitchingPrice: 800,
+    stitchingPrice: 350,
     deliveryCharge: DELIVERY_CHARGE
   },
 
@@ -158,7 +158,7 @@ const _HARDCODED_PRODUCTS = [
 
   {
     id: 5,
-    name: "Saanjh Palazzo Set",
+    name: "kasmiri Palazzo Set",
     designCode: "EA-011",
     category: "Palazzo",
     colour: "Ivory",
@@ -167,14 +167,14 @@ const _HARDCODED_PRODUCTS = [
     availableSizes: ["XS", "S", "M", "L", "XL"],
     description: "A fluid palazzo set in ivory crepe with a short embroidered kurta and wide-leg trousers. Minimal, modern and endlessly comfortable — a contemporary take on festive dressing.",
     images: [
-      "https://images.pexels.com/photos/2659787/pexels-photo-2659787.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/17611651/pexels-photo-17611651.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/32041557/pexels-photo-32041557.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/1149964/pexels-photo-1149964.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/6276032/pexels-photo-6276032.jpeg?auto=compress&cs=tinysrgb&h=600&w=900"
+      "https://i.pinimg.com/1200x/79/c2/ab/79c2ab2a130210f8833363160418ac4e.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/11/39/f6/1139f691d8c8b29d2a749fcf70047594.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/12/f7/a4/12f7a4759ba5ac376ab8cf0471cf2ced.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/3f/38/c0/3f38c0a1575ae9706d7027eb2c22afaf.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/92/b1/1b/92b11bd0070bf3d675f0d08c81e814e7.jpg?auto=compress&cs=tinysrgb&h=600&w=900"
     ],
-    materialCost: 4900,
-    stitchingPrice: 1500,
+    materialCost: 1800,
+    stitchingPrice: 1000,
     deliveryCharge: DELIVERY_CHARGE
   },
 
@@ -196,7 +196,7 @@ const _HARDCODED_PRODUCTS = [
       "https://images.pexels.com/photos/17246956/pexels-photo-17246956.jpeg?auto=compress&cs=tinysrgb&h=600&w=900"
     ],
     materialCost: 6300,
-    stitchingPrice: 1500,
+    stitchingPrice: 800,
     deliveryCharge: DELIVERY_CHARGE
   },
 
@@ -218,7 +218,7 @@ const _HARDCODED_PRODUCTS = [
       "https://images.pexels.com/photos/33101418/pexels-photo-33101418.jpeg?auto=compress&cs=tinysrgb&h=600&w=900"
     ],
     materialCost: 11700,
-    stitchingPrice: 3500,
+    stitchingPrice: 2500,
     deliveryCharge: DELIVERY_CHARGE
   },
  {
@@ -282,7 +282,7 @@ const _HARDCODED_PRODUCTS = [
       "https://images.pexels.com/photos/8751904/pexels-photo-8751904.jpeg?auto=compress&cs=tinysrgb&h=600&w=900"
     ],
     materialCost: 6700,
-    stitchingPrice: 1500,
+    stitchingPrice: 800,
     deliveryCharge: DELIVERY_CHARGE
   },
 
