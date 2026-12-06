@@ -189,11 +189,11 @@ const _HARDCODED_PRODUCTS = [
     availableSizes: ["S", "M", "L", "XL"],
     description: "A flared sharara in emerald georgette with gota-patti trim and a short embroidered kurti. The trousers sweep beautifully — a festive favourite for mehndi and haldi mornings.",
     images: [
-      "https://images.pexels.com/photos/8887117/pexels-photo-8887117.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/8140820/pexels-photo-8140820.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/8031944/pexels-photo-8031944.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/1322993/pexels-photo-1322993.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/17246956/pexels-photo-17246956.jpeg?auto=compress&cs=tinysrgb&h=600&w=900"
+      "https://i.pinimg.com/736x/28/9f/4b/289f4b2d1d2bf62a19edbf8abd40680e.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/e5/cd/68/e5cd68c4570678a18af3957885896a8e.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/64/24/e3/6424e32cc648478b12c3b86482782887.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/f2/9f/ac/f29fac26cc863a446f67039d40b6f254.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/a2/41/c3/a241c3511f698c9e20b6dedb48657415.jpg?auto=compress&cs=tinysrgb&h=600&w=900"
     ],
     materialCost: 6300,
     stitchingPrice: 800,
@@ -253,8 +253,8 @@ const _HARDCODED_PRODUCTS = [
     availableSizes: ["XS", "S", "M", "L", "XL"],
     description: "A statement designer blouse in royal blue velvet with gold zardozi at the neckline and sleeves. Padded, boned and finished to pair with your finest silk saree.",
     images: [
-      "https://images.pexels.com/photos/32519307/pexels-photo-32519307.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/19115366/pexels-photo-19115366.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/33/e0/23/33e023173bf5c271b71578c9c065eec6.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/7d/70/69/7d70697d26f3078cbf456d361e8af4ed.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
       "https://images.pexels.com/photos/19664455/pexels-photo-19664455.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
       "https://images.pexels.com/photos/34351520/pexels-photo-34351520.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
       "https://images.pexels.com/photos/4935559/pexels-photo-4935559.jpeg?auto=compress&cs=tinysrgb&h=600&w=900"
