@@ -79,11 +79,11 @@ const _HARDCODED_PRODUCTS = [
     availableSizes: ["XS", "S", "M", "L", "XL"],
     description: "A floor-grazing anarkali cut from silk Chanderi, hand-embroidered with resham florals and finished with a gold zari border. The silhouette floats with every step — made for festive evenings and reception celebrations.",
     images: [
-      "https://images.pexels.com/photos/14205210/pexels-photo-14205210.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/17040982/pexels-photo-17040982.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/17152210/pexels-photo-17152210.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/19115384/pexels-photo-19115384.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/8711176/pexels-photo-8711176.jpeg?auto=compress&cs=tinysrgb&h=600&w=900"
+      "https://i.pinimg.com/1200x/15/c6/43/15c64399e26373aacfdb709ed1f05b75.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/b6/f6/6c/b6f66c29bb9acd2f4a3705966fe933f9.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/e6/e0/d3/e6e0d37dc948b12d8f4592429b79c04c.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/05/71/ac/0571ac33f16c9748b7c8b3bb6d909f7e.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/474x/00/24/b4/0024b4e8d911105a58ff0db111872a40.jpg?auto=compress&cs=tinysrgb&h=600&w=900"
     ],
     materialCost: 2000,
     stitchingPrice: 1000,
