@@ -18,6 +18,31 @@
   <meta property="og:image" content="https://bolt.new/static/og_default.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+<style>
+    .brand-logo {
+      display: block;
+      width: min(156px, 28vw);
+      height: 54px;
+      object-fit: contain;
+      object-position: center;
+    }
+    .footer-brand .brand-logo {
+      width: min(190px, 80vw);
+      height: 78px;
+      object-position: left center;
+    }
+    .loader__logo {
+      display: block;
+      width: min(260px, 70vw);
+      height: 118px;
+      object-fit: contain;
+      margin: 0 auto 12px;
+    }
+    @media (max-width: 640px) {
+      .brand-logo { width: 132px; height: 46px; }
+      .footer-brand .brand-logo { width: 170px; height: 70px; }
+    }
+  </style>
 </head>
 <body>
 
@@ -187,17 +212,17 @@
   <script>
     // Category cards (home page)
     const CATS = [
-      { name: "Salwar Suit", img: "https://images.pexels.com/photos/30876168/pexels-photo-30876168.jpeg?auto=compress&cs=tinysrgb&h=600&w=450" },
-      { name: "Anarkali", img: "https://images.pexels.com/photos/14205210/pexels-photo-14205210.jpeg?auto=compress&cs=tinysrgb&h=600&w=450" },
-      { name: "Punjabi Suit", img: "https://images.pexels.com/photos/30196701/pexels-photo-30196701.jpeg?auto=compress&cs=tinysrgb&h=600&w=450" },
-      { name: "Kurti", img: "https://images.pexels.com/photos/13178920/pexels-photo-13178920.jpeg?auto=compress&cs=tinysrgb&h=600&w=450" },
-      { name: "Palazzo", img: "https://images.pexels.com/photos/2659787/pexels-photo-2659787.jpeg?auto=compress&cs=tinysrgb&h=600&w=450" },
-      { name: "Sharara", img: "https://images.pexels.com/photos/8887117/pexels-photo-8887117.jpeg?auto=compress&cs=tinysrgb&h=600&w=450" },
-      { name: "Lehenga", img: "https://images.pexels.com/photos/11726516/pexels-photo-11726516.jpeg?auto=compress&cs=tinysrgb&h=600&w=450" },
-      { name: "Blouse", img: "https://images.pexels.com/photos/32519307/pexels-photo-32519307.jpeg?auto=compress&cs=tinysrgb&h=600&w=450" },
-      { name: "Gown", img: "https://images.pexels.com/photos/5197764/pexels-photo-5197764.jpeg?auto=compress&cs=tinysrgb&h=600&w=450" },
+      { name: "Salwar Suit", img: "/public/suitdesign.jpg?auto=compress&cs=tinysrgb&h=600&w=450" },
+      { name: "Anarkali", img: "https://i.pinimg.com/736x/15/c6/43/15c64399e26373aacfdb709ed1f05b75.jpg/?auto=compress&cs=tinysrgb&h=600&w=450" },
+      { name: "Punjabi Suit", img: "https://i.pinimg.com/736x/53/ed/a2/53eda243399378a5e503a965e6cdb838.jpg?auto=compress&cs=tinysrgb&h=600&w=450" },
+      { name: "Kurti", img: https://i.pinimg.com/736x/26/1e/d9/261ed923e1154671ceca7905ed8cd3be.jpg?auto=compress&cs=tinysrgb&h=600&w=450" },
+      { name: "Palazzo", img: "https://i.pinimg.com/736x/16/37/1e/16371efe8d603560aba76026f463ba40.jpg?auto=compress&cs=tinysrgb&h=600&w=450" },
+      { name: "Sharara", img: "https://i.pinimg.com/736x/28/9f/4b/289f4b2d1d2bf62a19edbf8abd40680e.jpg?auto=compress&cs=tinysrgb&h=600&w=450" },
+      { name: "Lehenga", img: "https://i.pinimg.com/736x/14/4c/a1/144ca119a39d381b41ba188de6a3b32f.jpg?auto=compress&cs=tinysrgb&h=600&w=450" },
+      { name: "Blouse", img: "https://i.pinimg.com/736x/fe/24/ec/fe24ecfd3df4dbf52a835dd7a97e7be7.jpg?auto=compress&cs=tinysrgb&h=600&w=450" },
+      { name: "Gown", img: "https://i.pinimg.com/736x/2f/45/22/2f4522308ada98b4280c66fce46c32f2.jpg?auto=compress&cs=tinysrgb&h=600&w=450" },
       { name: "Bridal Wear", img: "https://images.pexels.com/photos/12959396/pexels-photo-12959396.jpeg?auto=compress&cs=tinysrgb&h=600&w=450" },
-      { name: "Party Wear", img: "https://images.pexels.com/photos/29069494/pexels-photo-29069494.jpeg?auto=compress&cs=tinysrgb&h=600&w=450" }
+      { name: "Party Wear", img: "https://i.pinimg.com/736x/a2/a0/6d/a2a06d4c92350b7d513d056f1baf8c7b.jpg?auto=compress&cs=tinysrgb&h=600&w=450" }
     ];
     const catGrid = document.getElementById("catGrid");
     catGrid.innerHTML = CATS.map((c, i) =>
