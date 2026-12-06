@@ -255,9 +255,9 @@ const _HARDCODED_PRODUCTS = [
     images: [
       "https://i.pinimg.com/736x/33/e0/23/33e023173bf5c271b71578c9c065eec6.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
       "https://i.pinimg.com/736x/7d/70/69/7d70697d26f3078cbf456d361e8af4ed.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/19664455/pexels-photo-19664455.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/34351520/pexels-photo-34351520.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/4935559/pexels-photo-4935559.jpeg?auto=compress&cs=tinysrgb&h=600&w=900"
+      "https://i.pinimg.com/736x/45/f2/06/45f206b06df1cca4fec7fd59ef1a4019.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/f0/40/ae/f040aebc8a107bddc98ad4aee55cf8ef.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/1a/e5/fb/1ae5fbe30af478a857a9b63469884f01.jpg?auto=compress&cs=tinysrgb&h=600&w=900"
     ],
     materialCost: 3600,
     stitchingPrice: 1500,
