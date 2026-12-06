@@ -122,12 +122,12 @@ const _HARDCODED_PRODUCTS = [
     fabric: "Cotton Slub",
     availableSizes: ["XS", "S", "M", "L", "XL", "XXL"],
     description: "A breezy Punjabi suit in sunshine yellow cotton slub with phulkari-inspired thread work on the yoke. Straight-cut kurta, matching salwar and a chiffon dupatta — effortless for daytime festivities.",
-    images: [
-      "https://images.pexels.com/photos/30196701/pexels-photo-30196701.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/8770996/pexels-photo-8770996.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/8887122/pexels-photo-8887122.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/20604437/pexels-photo-20604437.jpeg?auto=compress&cs=tinysrgb&h=900&w=600",
-      "https://images.pexels.com/photos/12972006/pexels-photo-12972006.jpeg?auto=compress&cs=tinysrgb&h=600&w=900"
+     images: [
+      "https://i.pinimg.com/736x/2b/48/be/2b48be6c72608a860b487dc922f19d5f.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/2b/48/be/2b48be6c72608a860b487dc922f19d5f.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/b1/69/02/b169026cddb19e2de75c9c11b9e28e75.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/e4/22/2b/e4222b7c0823121b6a6cd3ca78a32708.jpg?auto=compress&cs=tinysrgb&h=900&w=600",
+      "https://i.pinimg.com/736x/b6/65/c7/b665c7d5dae8782ecf649db21292a55c.jpg?auto=compress&cs=tinysrgb&h=600&w=900"
     ],
     materialCost: 4100,
     stitchingPrice: 350,
